@@ -106,7 +106,7 @@ streamlit run app.py
 Clone the repository:
 
 ```bash
-git clone <your-github-repository-link>
+git clone <https://github.com/arya-arun-123/Employee-Salary-Prediction.git>
 ```
 
 Navigate to the project directory:
